@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28 Nov 2026, 11:27 WIB",
+  "updatedAt": "29 Nov 2026, 01:38 WIB",
   "price": {
     "level": "$3,668.50"
   },
@@ -67,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 4.94% (+1.81%) dan indeks dolar (DXY) menguat ke 104.01 (+0.34%), sementara XAU/USD naik 2.92%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 4.94% (+1.81%) dan indeks dolar (DXY) menguat ke 104.03 (+0.02%), sementara XAU/USD naik 2.92%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -110,8 +110,8 @@
   "macro": {
     "yield10y": 4.94,
     "yield10yChange": 1.81,
-    "dxy": 104.01,
-    "dxyChange": 0.34
+    "dxy": 104.03,
+    "dxyChange": 0.02
   },
   "news": [],
   "sources": [
