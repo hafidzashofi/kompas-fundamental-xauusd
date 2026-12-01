@@ -1,5 +1,5 @@
 {
-  "generatedAt": "01 Nov 2026, 10:33 WIB",
+  "generatedAt": "01 Dec 2026, 20:21 WIB",
   "symbol": "GC=F",
   "yearsCovered": "2000-2026",
   "sampleCount": 27,
@@ -160,9 +160,9 @@
     {
       "month": 10,
       "name": "Okt",
-      "avgReturnPct": -0.27,
-      "winRatePct": 45.8,
-      "sampleYears": 24,
+      "avgReturnPct": -0.29,
+      "winRatePct": 47.8,
+      "sampleYears": 23,
       "best": {
         "year": 2024,
         "returnPct": 8.77
@@ -194,9 +194,9 @@
     {
       "month": 12,
       "name": "Des",
-      "avgReturnPct": 1.31,
-      "winRatePct": 72.7,
-      "sampleYears": 22,
+      "avgReturnPct": 1.02,
+      "winRatePct": 69.6,
+      "sampleYears": 23,
       "best": {
         "year": 2008,
         "returnPct": 8.26
@@ -252,15 +252,15 @@
     },
     {
       "label": "Okt",
-      "index": 111.0
+      "index": 110.98
     },
     {
       "label": "Nov",
-      "index": 112.78
+      "index": 112.76
     },
     {
       "label": "Des",
-      "index": 114.26
+      "index": 113.91
     }
   ],
   "note": "Dihitung dari return bulanan historis GC=F (COMEX Gold futures, data Yahoo Finance sejak 2000). Statistik masa lalu, bukan jaminan pergerakan di masa depan."
