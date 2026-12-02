@@ -1,18 +1,18 @@
 {
-  "updatedAt": "1 Dec 2026, 06:52 WIB",
+  "updatedAt": "2 Dec 2026, 15:25 WIB",
   "price": {
-    "level": "$3,654.60"
+    "level": "$3,641.00"
   },
-  "biasScore": -31,
-  "biasLabel": "BEARISH",
-  "bullishPct": 34,
-  "bearishPct": 66,
+  "biasScore": -25,
+  "biasLabel": "NETRAL condong BEARISH",
+  "bullishPct": 38,
+  "bearishPct": 62,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,654.60</span>, melemah 0.31% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,641.00</span>, menguat 0.37% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 24 Nov 2026 tercatat net long <span class=\"accent\">157,349</span> kontrak (42.1% dari open interest) — relatif seimbang. Net long ini turun 8,783 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 373,563 kontrak (turun 34,271), mengindikasikan sebagian posisi ditutup.",
     "Katalis terdekat: <b>Average Hourly Earnings m/m</b> pada 4 Dec 2026, 20:30 WIB — event high-impact yang berpotensi memicu volatilitas jangka pendek pada USD dan gold.",
-    "<b>Kesimpulan:</b> skor komposit -31/100 → bias <b>BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "<b>Kesimpulan:</b> skor komposit -25/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
     "reportDate": "24 Nov 2026",
@@ -30,7 +30,7 @@
     "oiChange": -34271,
     "rangeLow": "$3,425",
     "rangeHigh": "$5,586",
-    "structureNote": "OI & harga bergerak searah",
+    "structureNote": "OI & harga berlawanan arah",
     "tagLabel": "Melemah",
     "tagClass": "tag-bear",
     "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 24 Nov 2026; rentang dari harga 52 minggu terakhir"
@@ -58,7 +58,7 @@
     {
       "date": "4 Dec 2026, 20:30 WIB",
       "event": "Non-Farm Employment Change",
-      "note": "Dampak tinggi · Prediksi 94K · Sebelumnya 165K",
+      "note": "Dampak tinggi · Prediksi 92K · Sebelumnya 165K",
       "scenario": {
         "strong": {
           "label": "Lebih tinggi dari forecast (data lebih kuat)",
@@ -120,7 +120,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.92% (-0.26%) dan indeks dolar (DXY) menguat ke 104.42 (+0.39%), sementara XAU/USD turun 0.31%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 5.05% (+2.66%) dan indeks dolar (DXY) menguat ke 104.76 (+0.04%), sementara XAU/USD naik 0.37%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -148,9 +148,9 @@
       }
     ],
     "fedFundsRate": {
-      "rate": 3.88,
-      "changeFromPrior": 0.25,
-      "asOf": "2026-11-27"
+      "rate": 3.89,
+      "changeFromPrior": 0.01,
+      "asOf": "2026-11-30"
     },
     "mediaSentiment": null,
     "cpi": null,
@@ -161,10 +161,10 @@
     }
   },
   "macro": {
-    "yield10y": 4.92,
-    "yield10yChange": -0.26,
-    "dxy": 104.42,
-    "dxyChange": 0.39
+    "yield10y": 5.05,
+    "yield10yChange": 2.66,
+    "dxy": 104.76,
+    "dxyChange": 0.04
   },
   "news": [],
   "sources": [
