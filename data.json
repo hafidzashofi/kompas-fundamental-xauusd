@@ -1,18 +1,17 @@
 {
-  "updatedAt": "10 Dec 2026, 08:14 WIB",
+  "updatedAt": "11 Dec 2026, 11:02 WIB",
   "price": {
-    "level": "$3,830.30"
+    "level": "$3,667.00"
   },
-  "biasScore": -13,
-  "biasLabel": "NETRAL condong BEARISH",
-  "bullishPct": 44,
-  "bearishPct": 56,
+  "biasScore": -42,
+  "biasLabel": "BEARISH",
+  "bullishPct": 29,
+  "bearishPct": 71,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,830.30</span>, menguat 0.75% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,667.00</span>, melemah 2.1% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 1 Dec 2026 tercatat net long <span class=\"accent\">151,238</span> kontrak (43.2% dari open interest) — relatif seimbang. Net long ini turun 6,111 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 349,733 kontrak (turun 23,830), mengindikasikan sebagian posisi ditutup.",
-    "Katalis terdekat: <b>FOMC Press Conference</b> pada 10 Dec 2026, 02:30 WIB — event high-impact yang berpotensi memicu volatilitas jangka pendek pada USD dan gold.",
-    "<b>Kesimpulan:</b> skor komposit -13/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "<b>Kesimpulan:</b> skor komposit -42/100 → bias <b>BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
     "reportDate": "1 Dec 2026",
@@ -30,106 +29,16 @@
     "oiChange": -23830,
     "rangeLow": "$3,425",
     "rangeHigh": "$5,586",
-    "structureNote": "OI & harga berlawanan arah",
+    "structureNote": "OI & harga bergerak searah",
     "tagLabel": "Melemah",
     "tagClass": "tag-bear",
     "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 1 Dec 2026; rentang dari harga 52 minggu terakhir"
   },
   "calendar": [
     {
-      "date": "10 Dec 2026, 02:30 WIB",
-      "event": "FOMC Press Conference",
-      "note": "Dampak tinggi · Prediksi - · Sebelumnya -",
-      "scenario": {
-        "strong": {
-          "label": "Dovish (pangkas / sinyal pangkas suku bunga)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "USD melemah karena imbal hasil turun → emas jadi lebih menarik."
-        },
-        "weak": {
-          "label": "Hawkish (tahan / naikkan suku bunga)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "USD & yield naik → biaya peluang memegang emas meningkat."
-        }
-      }
-    },
-    {
-      "date": "10 Dec 2026, 20:30 WIB",
-      "event": "Core CPI m/m",
-      "note": "Dampak tinggi · Prediksi 0.2% · Sebelumnya 0.3%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
-    },
-    {
-      "date": "10 Dec 2026, 20:30 WIB",
-      "event": "Core CPI y/y",
-      "note": "Dampak tinggi · Prediksi 2.9% · Sebelumnya 2.6%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
-    },
-    {
-      "date": "10 Dec 2026, 20:30 WIB",
-      "event": "CPI m/m",
-      "note": "Dampak tinggi · Prediksi -0.1% · Sebelumnya 0.4%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
-    },
-    {
-      "date": "10 Dec 2026, 20:30 WIB",
-      "event": "CPI y/y",
-      "note": "Dampak tinggi · Prediksi 3.7% · Sebelumnya 3.7%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
+      "date": "-",
+      "event": "Tidak ada event high-impact USD terjadwal",
+      "note": "Cek kembali menjelang akhir pekan"
     }
   ],
   "positioning": {
@@ -158,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.94% (-1.34%) dan indeks dolar (DXY) melemah ke 104.65 (-0.00%), sementara XAU/USD naik 0.75%. Pola ini konsisten dengan hubungan klasik: yield/dolar turun mengangkat emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.93% (-0.16%) dan indeks dolar (DXY) melemah ke 105.65 (-0.02%), sementara XAU/USD turun 2.1%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -188,10 +97,15 @@
     "fedFundsRate": {
       "rate": 3.89,
       "changeFromPrior": 0.01,
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     },
     "mediaSentiment": null,
-    "cpi": null,
+    "cpi": {
+      "index": 336.04,
+      "yoyPct": 3.68,
+      "momPct": -0.44,
+      "asOf": "2026-11-01"
+    },
     "wti": {
       "price": 84.21,
       "changePct": 0.75,
@@ -199,10 +113,10 @@
     }
   },
   "macro": {
-    "yield10y": 4.94,
-    "yield10yChange": -1.34,
-    "dxy": 104.65,
-    "dxyChange": -0.0
+    "yield10y": 4.93,
+    "yield10yChange": -0.16,
+    "dxy": 105.65,
+    "dxyChange": -0.02
   },
   "news": [],
   "sources": [
