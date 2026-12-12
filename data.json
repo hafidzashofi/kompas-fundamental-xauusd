@@ -1,38 +1,38 @@
 {
-  "updatedAt": "11 Dec 2026, 11:02 WIB",
+  "updatedAt": "12 Dec 2026, 10:54 WIB",
   "price": {
-    "level": "$3,667.00"
+    "level": "$3,743.70"
   },
-  "biasScore": -42,
-  "biasLabel": "BEARISH",
-  "bullishPct": 29,
-  "bearishPct": 71,
+  "biasScore": 18,
+  "biasLabel": "NETRAL condong BULLISH",
+  "bullishPct": 59,
+  "bearishPct": 41,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,667.00</span>, melemah 2.1% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
-    "Posisi non-commercial (spekulan besar) pada laporan COT per 1 Dec 2026 tercatat net long <span class=\"accent\">151,238</span> kontrak (43.2% dari open interest) — relatif seimbang. Net long ini turun 6,111 kontrak dibanding pekan sebelumnya.",
-    "Open interest COMEX tercatat 349,733 kontrak (turun 23,830), mengindikasikan sebagian posisi ditutup.",
-    "<b>Kesimpulan:</b> skor komposit -42/100 → bias <b>BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,743.70</span>, melemah 0.06% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Posisi non-commercial (spekulan besar) pada laporan COT per 8 Dec 2026 tercatat net long <span class=\"accent\">160,260</span> kontrak (45.5% dari open interest) — relatif seimbang. Net long ini naik 9,022 kontrak dibanding pekan sebelumnya.",
+    "Open interest COMEX tercatat 352,525 kontrak (naik 2,792), mengindikasikan minat baru masuk pasar.",
+    "<b>Kesimpulan:</b> skor komposit +18/100 → bias <b>NETRAL condong BULLISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
-    "reportDate": "1 Dec 2026",
-    "ncLong": 205002,
-    "ncShort": 53764,
-    "netLong": 151238,
-    "weeklyChange": -6111,
-    "commercialNet": -171590,
-    "openInterest": 349733,
+    "reportDate": "8 Dec 2026",
+    "ncLong": 210058,
+    "ncShort": 49798,
+    "netLong": 160260,
+    "weeklyChange": 9022,
+    "commercialNet": -181263,
+    "openInterest": 352525,
     "tagLabel": "Seimbang",
     "tagClass": "tag-neutral"
   },
   "cme": {
-    "openInterest": 349733,
-    "oiChange": -23830,
+    "openInterest": 352525,
+    "oiChange": 2792,
     "rangeLow": "$3,425",
     "rangeHigh": "$5,586",
-    "structureNote": "OI & harga bergerak searah",
-    "tagLabel": "Melemah",
-    "tagClass": "tag-bear",
-    "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 1 Dec 2026; rentang dari harga 52 minggu terakhir"
+    "structureNote": "OI & harga berlawanan arah",
+    "tagLabel": "Menguat",
+    "tagClass": "tag-bull",
+    "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 8 Dec 2026; rentang dari harga 52 minggu terakhir"
   },
   "calendar": [
     {
@@ -43,31 +43,31 @@
   ],
   "positioning": {
     "hedgeFund": {
-      "long": 205002,
-      "short": 53764,
-      "net": 151238,
+      "long": 210058,
+      "short": 49798,
+      "net": 160260,
       "label": "NET LONG",
       "cls": "tag-bull"
     },
     "retail": {
-      "long": 40457,
-      "short": 20105,
-      "net": 20352,
-      "weeklyChange": -3099,
+      "long": 41050,
+      "short": 20047,
+      "net": 21003,
+      "weeklyChange": 651,
       "label": "NET LONG",
       "cls": "tag-bull"
     },
     "commercial": {
-      "long": 50639,
-      "short": 222229,
-      "net": -171590,
+      "long": 50115,
+      "short": 231378,
+      "net": -181263,
       "label": "NET SHORT",
       "cls": "tag-bear"
     },
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.93% (-0.16%) dan indeks dolar (DXY) melemah ke 105.65 (-0.02%), sementara XAU/USD turun 2.1%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.88% (-0.93%) dan indeks dolar (DXY) melemah ke 105.49 (-0.01%), sementara XAU/USD turun 0.06%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -95,9 +95,9 @@
       }
     ],
     "fedFundsRate": {
-      "rate": 3.89,
-      "changeFromPrior": 0.01,
-      "asOf": "2026-12-09"
+      "rate": 4.14,
+      "changeFromPrior": 0.25,
+      "asOf": "2026-12-10"
     },
     "mediaSentiment": null,
     "cpi": {
@@ -113,10 +113,10 @@
     }
   },
   "macro": {
-    "yield10y": 4.93,
-    "yield10yChange": -0.16,
-    "dxy": 105.65,
-    "dxyChange": -0.02
+    "yield10y": 4.88,
+    "yield10yChange": -0.93,
+    "dxy": 105.49,
+    "dxyChange": -0.01
   },
   "news": [],
   "sources": [
