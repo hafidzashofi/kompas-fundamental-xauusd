@@ -1,18 +1,17 @@
 {
-  "updatedAt": "16 Dec 2026, 11:54 WIB",
+  "updatedAt": "17 Dec 2026, 03:07 WIB",
   "price": {
-    "level": "$3,706.40"
+    "level": "$3,663.80"
   },
-  "biasScore": 10,
-  "biasLabel": "NETRAL condong BULLISH",
-  "bullishPct": 55,
-  "bearishPct": 45,
+  "biasScore": -1,
+  "biasLabel": "NETRAL",
+  "bullishPct": 50,
+  "bearishPct": 50,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,706.40</span>, melemah 0.85% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,663.80</span>, melemah 1.99% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 8 Dec 2026 tercatat net long <span class=\"accent\">160,260</span> kontrak (45.5% dari open interest) — relatif seimbang. Net long ini naik 9,022 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 352,525 kontrak (naik 2,792), mengindikasikan minat baru masuk pasar.",
-    "Katalis terdekat: <b>Core Retail Sales m/m</b> pada 16 Dec 2026, 20:30 WIB — event high-impact yang berpotensi memicu volatilitas jangka pendek pada USD dan gold.",
-    "<b>Kesimpulan:</b> skor komposit +10/100 → bias <b>NETRAL condong BULLISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "<b>Kesimpulan:</b> skor komposit -1/100 → bias <b>NETRAL</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
     "reportDate": "8 Dec 2026",
@@ -37,42 +36,9 @@
   },
   "calendar": [
     {
-      "date": "16 Dec 2026, 20:30 WIB",
-      "event": "Core Retail Sales m/m",
-      "note": "Dampak tinggi · Prediksi -0.1% · Sebelumnya 0.6%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
-    },
-    {
-      "date": "16 Dec 2026, 20:30 WIB",
-      "event": "Retail Sales m/m",
-      "note": "Dampak tinggi · Prediksi 0.0% · Sebelumnya 0.2%",
-      "scenario": {
-        "strong": {
-          "label": "Lebih tinggi dari forecast (data lebih kuat)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "Memperkuat ekspektasi The Fed hawkish → USD & yield naik → emas tertekan."
-        },
-        "weak": {
-          "label": "Lebih rendah dari forecast (data lebih lemah)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "Membuka peluang The Fed lebih dovish → USD melemah → emas naik."
-        }
-      }
+      "date": "-",
+      "event": "Tidak ada event high-impact USD terjadwal",
+      "note": "Cek kembali menjelang akhir pekan"
     }
   ],
   "positioning": {
@@ -101,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 4.84% (-0.41%) dan indeks dolar (DXY) menguat ke 106.01 (+0.27%), sementara XAU/USD turun 0.85%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 4.89% (+1.16%) dan indeks dolar (DXY) menguat ke 106.62 (+0.85%), sementara XAU/USD turun 1.99%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -147,10 +113,10 @@
     }
   },
   "macro": {
-    "yield10y": 4.84,
-    "yield10yChange": -0.41,
-    "dxy": 106.01,
-    "dxyChange": 0.27
+    "yield10y": 4.89,
+    "yield10yChange": 1.16,
+    "dxy": 106.62,
+    "dxyChange": 0.85
   },
   "news": [],
   "sources": [
