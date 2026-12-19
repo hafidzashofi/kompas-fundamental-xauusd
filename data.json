@@ -1,17 +1,17 @@
 {
-  "updatedAt": "19 Dec 2026, 08:50 WIB",
+  "updatedAt": "19 Dec 2026, 22:39 WIB",
   "price": {
-    "level": "$3,675.10"
+    "level": "$3,677.90"
   },
-  "biasScore": -17,
+  "biasScore": -16,
   "biasLabel": "NETRAL condong BEARISH",
   "bullishPct": 42,
   "bearishPct": 58,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,675.10</span>, melemah 1.59% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,677.90</span>, melemah 1.52% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 16 Dec 2026 tercatat net long <span class=\"accent\">168,557</span> kontrak (46.1% dari open interest) — relatif seimbang. Net long ini naik 844 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 365,321 kontrak (naik 501), mengindikasikan minat baru masuk pasar.",
-    "<b>Kesimpulan:</b> skor komposit -17/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "<b>Kesimpulan:</b> skor komposit -16/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
     "reportDate": "16 Dec 2026",
@@ -67,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 4.98% (+0.16%) dan indeks dolar (DXY) menguat ke 106.44 (+0.37%), sementara XAU/USD turun 1.59%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 4.98% (+0.16%) dan indeks dolar (DXY) menguat ke 106.44 (+0.14%), sementara XAU/USD turun 1.52%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -116,7 +116,7 @@
     "yield10y": 4.98,
     "yield10yChange": 0.16,
     "dxy": 106.44,
-    "dxyChange": 0.37
+    "dxyChange": 0.14
   },
   "news": [],
   "sources": [
