@@ -1,14 +1,14 @@
 {
-  "updatedAt": "24 Dec 2026, 09:59 WIB",
+  "updatedAt": "25 Dec 2026, 00:30 WIB",
   "price": {
-    "level": "$3,649.20"
+    "level": "$3,649.70"
   },
   "biasScore": 8,
   "biasLabel": "NETRAL",
   "bullishPct": 54,
   "bearishPct": 46,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,649.20</span>, menguat 0.85% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,649.70</span>, menguat 0.86% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 21 Dec 2026 tercatat net long <span class=\"accent\">169,813</span> kontrak (45.8% dari open interest) — relatif seimbang. Net long ini naik 1,256 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 370,718 kontrak (naik 5,397), mengindikasikan minat baru masuk pasar.",
     "<b>Kesimpulan:</b> skor komposit +8/100 → bias <b>NETRAL</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
@@ -67,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 5.03% (+0.34%) dan indeks dolar (DXY) melemah ke 106.23 (-0.12%), sementara XAU/USD naik 0.85%. Pola ini konsisten dengan hubungan klasik: yield/dolar turun mengangkat emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 5.03% (+0.08%) dan indeks dolar (DXY) melemah ke 106.06 (-0.28%), sementara XAU/USD naik 0.86%. Pola ini konsisten dengan hubungan klasik: yield/dolar turun mengangkat emas.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -114,9 +114,9 @@
   },
   "macro": {
     "yield10y": 5.03,
-    "yield10yChange": 0.34,
-    "dxy": 106.23,
-    "dxyChange": -0.12
+    "yield10yChange": 0.08,
+    "dxy": 106.06,
+    "dxyChange": -0.28
   },
   "news": [],
   "sources": [
