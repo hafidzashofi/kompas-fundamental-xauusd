@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26 Dec 2026, 23:44 WIB",
+  "updatedAt": "27 Dec 2026, 09:10 WIB",
   "price": {
     "level": "$3,646.70"
   },
@@ -67,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 5.03% (+0.00%) dan indeks dolar (DXY) melemah ke 106.06 (-0.28%), sementara XAU/USD naik 0.78%. Pola ini konsisten dengan hubungan klasik: yield/dolar turun mengangkat emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 5.03% (+0.00%) dan indeks dolar (DXY) menguat ke 106.12 (+0.06%), sementara XAU/USD naik 0.78%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -115,8 +115,8 @@
   "macro": {
     "yield10y": 5.03,
     "yield10yChange": 0.0,
-    "dxy": 106.06,
-    "dxyChange": -0.28
+    "dxy": 106.12,
+    "dxyChange": 0.06
   },
   "news": [],
   "sources": [
