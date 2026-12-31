@@ -1,88 +1,73 @@
 {
-  "updatedAt": "31 Dec 2026, 01:13 WIB",
+  "updatedAt": "31 Dec 2026, 10:20 WIB",
   "price": {
-    "level": "$3,529.50"
+    "level": "$3,580.30"
   },
-  "biasScore": -10,
+  "biasScore": -13,
   "biasLabel": "NETRAL condong BEARISH",
-  "bullishPct": 45,
-  "bearishPct": 55,
+  "bullishPct": 44,
+  "bearishPct": 56,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,529.50</span>, melemah 0.97% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
-    "Posisi non-commercial (spekulan besar) pada laporan COT per 21 Dec 2026 tercatat net long <span class=\"accent\">169,813</span> kontrak (45.8% dari open interest) — relatif seimbang. Net long ini naik 1,256 kontrak dibanding pekan sebelumnya.",
-    "Open interest COMEX tercatat 370,718 kontrak (naik 5,397), mengindikasikan minat baru masuk pasar.",
-    "Katalis terdekat: <b>FOMC Meeting Minutes</b> pada 31 Dec 2026, 02:00 WIB — event high-impact yang berpotensi memicu volatilitas jangka pendek pada USD dan gold.",
-    "<b>Kesimpulan:</b> skor komposit -10/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,580.30</span>, melemah 0.0% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Posisi non-commercial (spekulan besar) pada laporan COT per 28 Dec 2026 tercatat net long <span class=\"accent\">166,059</span> kontrak (44.9% dari open interest) — relatif seimbang. Net long ini turun 3,754 kontrak dibanding pekan sebelumnya.",
+    "Open interest COMEX tercatat 370,175 kontrak (turun 543), mengindikasikan sebagian posisi ditutup.",
+    "<b>Kesimpulan:</b> skor komposit -13/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
-    "reportDate": "21 Dec 2026",
-    "ncLong": 219516,
-    "ncShort": 49703,
-    "netLong": 169813,
-    "weeklyChange": 1256,
-    "commercialNet": -192197,
-    "openInterest": 370718,
+    "reportDate": "28 Dec 2026",
+    "ncLong": 211767,
+    "ncShort": 45708,
+    "netLong": 166059,
+    "weeklyChange": -3754,
+    "commercialNet": -189985,
+    "openInterest": 370175,
     "tagLabel": "Seimbang",
     "tagClass": "tag-neutral"
   },
   "cme": {
-    "openInterest": 370718,
-    "oiChange": 5397,
+    "openInterest": 370175,
+    "oiChange": -543,
     "rangeLow": "$3,425",
     "rangeHigh": "$5,586",
-    "structureNote": "OI & harga berlawanan arah",
-    "tagLabel": "Menguat",
-    "tagClass": "tag-bull",
-    "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 21 Dec 2026; rentang dari harga 52 minggu terakhir"
+    "structureNote": "OI & harga bergerak searah",
+    "tagLabel": "Melemah",
+    "tagClass": "tag-bear",
+    "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 28 Dec 2026; rentang dari harga 52 minggu terakhir"
   },
   "calendar": [
     {
-      "date": "31 Dec 2026, 02:00 WIB",
-      "event": "FOMC Meeting Minutes",
-      "note": "Dampak tinggi · Prediksi - · Sebelumnya -",
-      "scenario": {
-        "strong": {
-          "label": "Dovish (pangkas / sinyal pangkas suku bunga)",
-          "impact": "Bullish",
-          "cls": "tag-bull",
-          "reason": "USD melemah karena imbal hasil turun → emas jadi lebih menarik."
-        },
-        "weak": {
-          "label": "Hawkish (tahan / naikkan suku bunga)",
-          "impact": "Bearish",
-          "cls": "tag-bear",
-          "reason": "USD & yield naik → biaya peluang memegang emas meningkat."
-        }
-      }
+      "date": "-",
+      "event": "Tidak ada event high-impact USD terjadwal",
+      "note": "Cek kembali menjelang akhir pekan"
     }
   ],
   "positioning": {
     "hedgeFund": {
-      "long": 219516,
-      "short": 49703,
-      "net": 169813,
+      "long": 211767,
+      "short": 45708,
+      "net": 166059,
       "label": "NET LONG",
       "cls": "tag-bull"
     },
     "retail": {
-      "long": 42156,
-      "short": 19772,
-      "net": 22384,
-      "weeklyChange": 566,
+      "long": 43066,
+      "short": 19140,
+      "net": 23926,
+      "weeklyChange": 1542,
       "label": "NET LONG",
       "cls": "tag-bull"
     },
     "commercial": {
-      "long": 53675,
-      "short": 245872,
-      "net": -192197,
+      "long": 56770,
+      "short": 246755,
+      "net": -189985,
       "label": "NET SHORT",
       "cls": "tag-bear"
     },
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 5.06% (-0.04%) dan indeks dolar (DXY) menguat ke 106.94 (+0.12%), sementara XAU/USD turun 0.97%. Pola ini konsisten dengan hubungan klasik: yield/dolar naik menekan emas.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun turun ke 5.06% (-0.16%) dan indeks dolar (DXY) melemah ke 106.95 (-0.05%), sementara XAU/USD turun 0.0%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
@@ -112,7 +97,7 @@
     "fedFundsRate": {
       "rate": 4.14,
       "changeFromPrior": 0.25,
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     "mediaSentiment": null,
     "cpi": {
@@ -122,16 +107,16 @@
       "asOf": "2026-11-01"
     },
     "wti": {
-      "price": 86.64,
-      "changePct": 2.57,
-      "asOf": "2026-12-22"
+      "price": 80.9,
+      "changePct": -1.84,
+      "asOf": "2026-12-29"
     }
   },
   "macro": {
     "yield10y": 5.06,
-    "yield10yChange": -0.04,
-    "dxy": 106.94,
-    "dxyChange": 0.12
+    "yield10yChange": -0.16,
+    "dxy": 106.95,
+    "dxyChange": -0.05
   },
   "news": [],
   "sources": [
