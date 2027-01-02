@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2 Jan 2027, 01:40 WIB",
+  "updatedAt": "2 Jan 2027, 10:02 WIB",
   "price": {
     "level": "$3,588.90"
   },
-  "biasScore": 2,
-  "biasLabel": "NETRAL",
-  "bullishPct": 51,
-  "bearishPct": 49,
+  "biasScore": -13,
+  "biasLabel": "NETRAL condong BEARISH",
+  "bullishPct": 44,
+  "bearishPct": 56,
   "narrative": [
-    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,588.90</span>, menguat 1.56% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
+    "Harga XAU/USD saat ini berada di area <span class=\"accent\">$3,588.90</span>, melemah 0.0% pada sesi terakhir, dengan rentang 52 minggu $3,425–$5,586.",
     "Posisi non-commercial (spekulan besar) pada laporan COT per 28 Dec 2026 tercatat net long <span class=\"accent\">166,059</span> kontrak (44.9% dari open interest) — relatif seimbang. Net long ini turun 3,754 kontrak dibanding pekan sebelumnya.",
     "Open interest COMEX tercatat 370,175 kontrak (turun 543), mengindikasikan sebagian posisi ditutup.",
-    "<b>Kesimpulan:</b> skor komposit +2/100 → bias <b>NETRAL</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
+    "<b>Kesimpulan:</b> skor komposit -13/100 → bias <b>NETRAL condong BEARISH</b>. Ini gabungan sinyal dari momentum posisi spekulan, tingkat crowding, dan momentum harga terkini — bukan sinyal entry, melainkan konteks fundamental untuk melengkapi analisis teknikal kamu."
   ],
   "cot": {
     "reportDate": "28 Dec 2026",
@@ -29,7 +29,7 @@
     "oiChange": -543,
     "rangeLow": "$3,425",
     "rangeHigh": "$5,586",
-    "structureNote": "OI & harga berlawanan arah",
+    "structureNote": "OI & harga bergerak searah",
     "tagLabel": "Melemah",
     "tagClass": "tag-bear",
     "footnote": "Open interest kontrak Gold 100oz COMEX per laporan CFTC 28 Dec 2026; rentang dari harga 52 minggu terakhir"
@@ -67,7 +67,7 @@
     "alignmentNote": "Retail dan hedge fund/spekulan besar searah — tren yang sedang berjalan cenderung didukung mayoritas pelaku pasar, termasuk institusi besar."
   },
   "policy": {
-    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 5.2% (+2.85%) dan indeks dolar (DXY) menguat ke 107.45 (+0.01%), sementara XAU/USD naik 1.56%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
+    "todayNote": "Hari ini yield US Treasury 10-tahun naik ke 5.2% (+2.85%) dan indeks dolar (DXY) menguat ke 107.45 (+0.01%), sementara XAU/USD turun 0.0%. Pergerakannya tidak sepenuhnya sejalan pola klasik — kemungkinan ada faktor lain (geopolitik, arus safe-haven, atau positioning) yang lebih dominan hari ini.",
     "mechanisms": [
       {
         "title": "Suku bunga The Fed (FOMC)",
